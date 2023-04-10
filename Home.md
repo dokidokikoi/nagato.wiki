@@ -1,1 +1,1 @@
-Welcome to the nagato wiki!
+- model
